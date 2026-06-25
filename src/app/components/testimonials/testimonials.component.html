@@ -1,0 +1,18 @@
+<section class="testimonials" id="testimonios">
+  <div class="container">
+    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    <div class="testimonial-grid">
+      @for (testimonial of plantsService.testimonials(); track testimonial.id) {
+        <div class="testimonial-card">
+          <div class="stars">
+            @for (star of [1, 2, 3, 4, 5]; track star) {
+              <span>⭐</span>
+            }
+          </div>
+          <p class="testimonial-text">{{ testimonial.text }}</p>
+          <p class="testimonial-author">— {{ testimonial.author }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

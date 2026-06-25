@@ -1,0 +1,18 @@
+<section class="categories" id="plantas">
+  <div class="container">
+    <h2 class="section-title">Nuestras plantas</h2>
+    <div class="plant-grid">
+      @for (plant of plantsService.plants(); track plant.id) {
+        <div class="plant-card">
+          <div class="plant-image">{{ plant.icon }}</div>
+          <div class="plant-info">
+            <h3>{{ plant.name }}</h3>
+            <p>{{ plant.description }}</p>
+            <div class="price">${{ plant.price }}</div>
+            <button class="btn btn-primary" (click)="addToCart(plant)">Agregar al carrito</button>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

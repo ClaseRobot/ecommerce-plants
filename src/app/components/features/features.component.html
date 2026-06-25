@@ -1,0 +1,14 @@
+<section class="features" id="beneficios">
+  <div class="container">
+    <h2 class="section-title">¿Por qué elegirnos?</h2>
+    <div class="feature-grid">
+      @for (feature of features; track feature.title) {
+        <div class="feature-item">
+          <div class="feature-icon">{{ feature.icon }}</div>
+          <h3>{{ feature.title }}</h3>
+          <p>{{ feature.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
